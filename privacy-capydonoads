@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Yuzubara: Capybara Puzzle by YukiMind.">
+  <title>Yuzubara: Capybara Puzzle Privacy Policy | YukiMind</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #533721;
+      --muted: #725d4d;
+      --accent: #346d58;
+      --paper: #fffdf8;
+      --background: #fff5e7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font: 17px/1.75 system-ui, -apple-system, BlinkMacSystemFont,
+            "Segoe UI", Arial, sans-serif;
+    }
+
+    main {
+      max-width: 940px;
+      margin: 0 auto;
+      padding: 42px 24px 72px;
+    }
+
+    h1 {
+      font-size: clamp(29px, 5vw, 43px);
+      line-height: 1.2;
+      margin: 10px 0 20px;
+    }
+
+    h2 {
+      font-size: 24px;
+      line-height: 1.35;
+      margin-top: 36px;
+    }
+
+    p, li {
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #a25613;
+      outline-offset: 4px;
+    }
+
+    .brand {
+      font-weight: 750;
+      color: var(--accent);
+      letter-spacing: .08em;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .summary {
+      background: var(--paper);
+      padding: 22px 24px;
+      border: 1px solid #e1c7a6;
+      border-left: 5px solid var(--accent);
+      border-radius: 16px;
+    }
+
+    nav {
+      margin: 24px 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+    }
+
+    code {
+      font-size: .9em;
+    }
+
+    @media (max-width: 540px) {
+      main {
+        padding: 26px 18px 48px;
+      }
+
+      .summary {
+        padding: 18px;
+      }
+
+      body {
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 22px;
+      }
+    }
+
+    @media print {
+      body {
+        background: white;
+      }
+
+      main {
+        max-width: none;
+        padding: 15px;
+      }
+
+      a {
+        color: inherit;
+      }
+
+      .summary {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<main>
+  <div class="brand">YUKIMIND &middot; YUZUBARA</div>
+
+  <h1>Yuzubara: Capybara Puzzle Privacy Policy</h1>
+
+  <p class="meta">
+    <strong>Effective date and last updated:</strong> November 20, 2026
+  </p>
+
+  <p>
+    Yuzubara: Capybara Puzzle (the "game"), Android package
+    <code>com.yukimind.capydoku</code>, is provided by YukiMind
+    ("we", "us", or "our"). Contact us at
+    <a href="mailto:support@yukimind.com">support@yukimind.com</a>
+    for privacy questions or requests.
+  </p>
+
+  <p class="summary">
+    <strong>Summary:</strong>
+    The game works offline and stores progress and settings on your device.
+    The current version has no advertising, analytics collection, cloud crash
+    reporting, or real-money payment processing. It requires no player account
+    and does not send saved games or local gameplay logs to us.
+    We receive information if you choose to contact support.
+    This policy page is hosted through GitHub Pages.
+  </p>
+
+  <nav aria-label="Policy navigation">
+    <a href="#local-data">Local data</a>
+    <a href="#services">Advertising and purchases</a>
+    <a href="#support">Support</a>
+    <a href="#your-choices">Your choices and deletion</a>
+    <a href="#children">Children's privacy</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <h2 id="local-data">1. Game data on your device</h2>
+
+  <p>
+    The game saves unlocked and completed levels, unfinished boards,
+    capybara placements, X marks and leaf notes, tutorial progress,
+    hearts and mistakes, daily challenge records, orange balance,
+    Hint and Discover inventory and use, and preferences such as
+    language, sound, music, and spending confirmation on your device.
+  </p>
+
+  <p>
+    It also keeps limited local gameplay and virtual-economy records,
+    including level identifiers, attempt outcomes, timestamps, play duration,
+    mistakes, tool use, restarts, rewards, and orange balance changes.
+    These records support local gameplay review and troubleshooting.
+    They are not automatically uploaded to us or an analytics service.
+  </p>
+
+  <p>
+    We do not operate a player-account system, developer-hosted cloud save,
+    social chat, public leaderboard, or server that receives your gameplay
+    records. We cannot retrieve a local-only save from our servers.
+  </p>
+
+  <p>
+    Your operating system or Google account backup settings may back up or
+    restore app data. Platform backups are not a YukiMind cloud-save service.
+    Clearing app storage or uninstalling the game may permanently remove
+    progress and consumable inventory. Existing platform backups may be
+    retained separately under your account settings.
+  </p>
+
+  <h2 id="services">
+    2. Advertising, analytics, purchases, and device access
+  </h2>
+
+  <p>
+    The current version is ad-free. It includes no advertising SDKs,
+    interstitial ads, or rewarded-video ads, and does not use an advertising
+    ID to track you. It does not use Firebase Analytics, Firebase Crashlytics,
+    Unity Analytics, or another in-game analytics or cloud crash-reporting
+    service.
+  </p>
+
+  <p>
+    The version covered by this policy does not process real-money purchases
+    or collect payment details. We do not receive card numbers, bank details,
+    receipts, or purchase tokens through this version.
+    If payment services are introduced, we will update this policy before
+    those services begin processing information.
+  </p>
+
+  <p>
+    The game does not request access to contacts, precise location, the camera,
+    microphone, or personal photo library. You do not need to provide a name,
+    email address, or login to play.
+  </p>
+
+  <p>
+    Google Play and Android may independently process installation, update,
+    platform diagnostic, and backup information under your platform settings
+    and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
+    This is separate from information sent by the game to YukiMind.
+  </p>
+
+  <h2 id="support">3. Information you provide to support</h2>
+
+  <p>
+    If you email us, we receive your email address and whatever information
+    you choose to include, such as your message, app version, device details,
+    screenshots, or local logs. We use it to respond, investigate problems,
+    handle privacy requests, and maintain necessary support records.
+    Screenshots and logs are not automatically attached or uploaded by
+    the game.
+  </p>
+
+  <p>
+    Please do not send passwords, full payment-card details, or unnecessary
+    sensitive information. Our email providers process messages to deliver
+    support. Where a legal basis is required, we process this information
+    to provide requested assistance, pursue legitimate interests in
+    maintaining and securing our services where permitted, or meet
+    legal obligations.
+  </p>
+
+  <h2 id="sharing">4. Sharing and international processing</h2>
+
+  <p>
+    We do not sell personal information or share it for targeted advertising.
+    Local game data is not automatically transmitted to us, so we do not
+    share a server-side copy of your save or gameplay history.
+  </p>
+
+  <p>
+    Email and website-hosting providers process information needed to deliver
+    those services. We may disclose support information where required by law
+    or reasonably necessary to protect rights, prevent misuse, or secure our
+    services. Providers may process information outside your country under
+    their applicable terms, policies, and safeguards.
+  </p>
+
+  <h2 id="retention">5. Retention and security</h2>
+
+  <p>
+    Local game data remains on your device until cleared, overwritten, or
+    removed. Local gameplay logs are rotated to limit their size.
+    Backups, if enabled, follow platform retention settings.
+  </p>
+
+  <p>
+    We retain support correspondence only as long as needed to resolve
+    requests, maintain necessary service records, and meet legal obligations.
+    You may ask us to delete information you sent, subject to those
+    obligations. Email and hosting providers retain their operational
+    records under their own policies.
+  </p>
+
+  <p>
+    Game saves use the operating system's app storage.
+    We do not claim that saves are separately encrypted by the game or that
+    any storage or transmission method is completely secure.
+    Access to support correspondence is limited to people and providers
+    who need it for support and related obligations.
+  </p>
+
+  <h2 id="your-choices">6. Your choices and privacy requests</h2>
+
+  <ul>
+    <li>
+      Play without creating an account or providing contact information.
+    </li>
+    <li>
+      Delete local data through Android Settings &rarr; Apps &rarr;
+      Yuzubara: Capybara Puzzle &rarr; Storage &rarr; Clear storage;
+      wording varies by device. This removes progress, oranges, and item
+      inventory, so consider that loss before proceeding.
+    </li>
+    <li>
+      Manage platform backups through Android or Google account settings.
+      Clearing local data does not necessarily remove an existing backup.
+    </li>
+    <li>
+      Choose whether to contact support and what information to include.
+    </li>
+    <li>
+      Request access, correction, deletion, restriction, objection, or
+      portability of personal information we hold, where applicable, at
+      <a href="mailto:support@yukimind.com?subject=Yuzubara%20privacy%20request">
+        support@yukimind.com
+      </a>.
+      Identify the game and describe your request. We may ask for limited
+      information to verify it.
+    </li>
+  </ul>
+
+  <p>
+    There is no Yuzubara player account to delete.
+    We cannot remotely access or erase a local-only save.
+    Independently held platform or hosting information may require the
+    provider's own controls or request channels.
+    Depending on your location, you may contact your local
+    data-protection authority.
+  </p>
+
+  <h2 id="children">7. Children's privacy</h2>
+
+  <p>
+    The local-only approach to gameplay data applies regardless of age.
+    We do not knowingly collect personal information from children through
+    the game, require children to register, or include advertising or tracking
+    SDKs in this version. If you believe a child has sent personal information
+    directly to us, contact
+    <a href="mailto:support@yukimind.com">support@yukimind.com</a>
+    so we can review and address it, including deletion where appropriate.
+  </p>
+
+  <h2 id="website">8. This policy website</h2>
+
+  <p>
+    This page uses GitHub Pages. It includes no advertising, analytics scripts,
+    external fonts, or tracking cookies. GitHub may process IP addresses and
+    request logs to deliver and secure the site. See the
+    <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
+      GitHub General Privacy Statement
+    </a>.
+    Other websites you choose to visit follow their own privacy practices.
+  </p>
+
+  <h2 id="changes">9. Policy changes</h2>
+
+  <p>
+    We may update this policy when the game, providers, or relevant requirements
+    change. We will revise the date above and provide additional notice or
+    obtain consent where required. New advertising, analytics, cloud-save,
+    or payment services require corresponding disclosures; they are not
+    active services in this policy.
+  </p>
+
+  <h2 id="contact">10. Contact</h2>
+
+  <p>
+    YukiMind<br>
+    Game: Yuzubara: Capybara Puzzle<br>
+    Android package: <code>com.yukimind.capydoku</code><br>
+    Email:
+    <a href="mailto:support@yukimind.com">support@yukimind.com</a><br>
+    Website: <a href="https://yukimind.com/">yukimind.com</a>
+  </p>
+</main>
+</body>
+</html>
