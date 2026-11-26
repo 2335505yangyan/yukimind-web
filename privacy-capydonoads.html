@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for Yuzubara: Capybara Puzzle by YukiMind.">
+  <meta name="description"
+        content="Privacy Policy for Yuzubara: Capybara Puzzle by YukiMind.">
   <title>Yuzubara: Capybara Puzzle Privacy Policy | YukiMind</title>
   <style>
     :root {
@@ -15,9 +16,7 @@
       --background: #fff5e7;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -45,9 +44,7 @@
       margin-top: 36px;
     }
 
-    p, li {
-      overflow-wrap: anywhere;
-    }
+    p, li { overflow-wrap: anywhere; }
 
     a {
       color: var(--accent);
@@ -85,45 +82,20 @@
       gap: 10px 18px;
     }
 
-    code {
-      font-size: .9em;
-    }
+    code { font-size: .9em; }
 
     @media (max-width: 540px) {
-      main {
-        padding: 26px 18px 48px;
-      }
-
-      .summary {
-        padding: 18px;
-      }
-
-      body {
-        font-size: 16px;
-      }
-
-      h2 {
-        font-size: 22px;
-      }
+      main { padding: 26px 18px 48px; }
+      .summary { padding: 18px; }
+      body { font-size: 16px; }
+      h2 { font-size: 22px; }
     }
 
     @media print {
-      body {
-        background: white;
-      }
-
-      main {
-        max-width: none;
-        padding: 15px;
-      }
-
-      a {
-        color: inherit;
-      }
-
-      .summary {
-        break-inside: avoid;
-      }
+      body { background: white; }
+      main { max-width: none; padding: 15px; }
+      a { color: inherit; }
+      .summary { break-inside: avoid; }
     }
   </style>
 </head>
@@ -135,7 +107,7 @@
   <h1>Yuzubara: Capybara Puzzle Privacy Policy</h1>
 
   <p class="meta">
-    <strong>Effective date and last updated:</strong> November 20, 2026
+    <strong>Effective date and last updated:</strong> November 26, 2026
   </p>
 
   <p>
@@ -148,17 +120,18 @@
 
   <p class="summary">
     <strong>Summary:</strong>
-    The game works offline and stores progress and settings on your device.
-    The current version has no advertising, analytics collection, cloud crash
-    reporting, or real-money payment processing. It requires no player account
-    and does not send saved games or local gameplay logs to us.
+    Puzzle gameplay works offline. Progress, settings, and virtual currency
+    balances are stored on your device. The game has no advertising and
+    requires no player account. Optional orange packs are purchased through
+    Google Play Billing using Unity In-App Purchasing. Purchase services
+    may process transaction, identifier, device, and operational information.
+    Saved boards and local gameplay logs are not automatically uploaded to us.
     We receive information if you choose to contact support.
-    This policy page is hosted through GitHub Pages.
   </p>
 
   <nav aria-label="Policy navigation">
     <a href="#local-data">Local data</a>
-    <a href="#services">Advertising and purchases</a>
+    <a href="#services">Purchases and services</a>
     <a href="#support">Support</a>
     <a href="#your-choices">Your choices and deletion</a>
     <a href="#children">Children's privacy</a>
@@ -180,7 +153,7 @@
     including level identifiers, attempt outcomes, timestamps, play duration,
     mistakes, tool use, restarts, rewards, and orange balance changes.
     These records support local gameplay review and troubleshooting.
-    They are not automatically uploaded to us or an analytics service.
+    They are not automatically uploaded to us or a gameplay analytics service.
   </p>
 
   <p>
@@ -193,41 +166,109 @@
     Your operating system or Google account backup settings may back up or
     restore app data. Platform backups are not a YukiMind cloud-save service.
     Clearing app storage or uninstalling the game may permanently remove
-    progress and consumable inventory. Existing platform backups may be
-    retained separately under your account settings.
+    progress, oranges, and item inventory. Existing platform backups may
+    be retained separately under your account settings.
   </p>
 
   <h2 id="services">
-    2. Advertising, analytics, purchases, and device access
+    2. Advertising, purchases, SDK processing, and device access
   </h2>
 
   <p>
     The current version is ad-free. It includes no advertising SDKs,
     interstitial ads, or rewarded-video ads, and does not use an advertising
-    ID to track you. It does not use Firebase Analytics, Firebase Crashlytics,
-    Unity Analytics, or another in-game analytics or cloud crash-reporting
-    service.
+    ID for advertising or tracking.
   </p>
 
   <p>
-    The version covered by this policy does not process real-money purchases
-    or collect payment details. We do not receive card numbers, bank details,
-    receipts, or purchase tokens through this version.
-    If payment services are introduced, we will update this policy before
-    those services begin processing information.
+    We do not enable Firebase Analytics, Firebase Crashlytics, or a separate
+    Unity Analytics gameplay service. This does not mean that the purchase
+    SDK processes no data: purchase-related operational analytics,
+    diagnostics, error information, and performance information may be
+    processed as described below.
   </p>
 
   <p>
-    The game does not request access to contacts, precise location, the camera,
-    microphone, or personal photo library. You do not need to provide a name,
-    email address, or login to play.
+    Optional purchases of fixed orange packs are processed by Google Play
+    Billing through Unity In-App Purchasing. Google handles payment
+    credentials, billing, and refund requests. We do not receive your full
+    payment-card or bank details.
   </p>
 
   <p>
-    Google Play and Android may independently process installation, update,
-    platform diagnostic, and backup information under your platform settings
-    and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.
-    This is separate from information sent by the game to YukiMind.
+    The game receives product identifiers, purchase status, receipts,
+    and purchase tokens to verify completed purchases, deliver oranges,
+    recover unfinished transactions, and prevent duplicate rewards.
+    It stores the resulting orange balance and a hashed purchase identifier
+    locally.
+  </p>
+
+  <p>
+    The game has no YukiMind player account or developer-operated cloud save.
+    We cannot restore a locally stored orange balance or spent consumables
+    through such an account. Recovery of unfinished store transactions is
+    separate from restoration of an already delivered consumable balance.
+  </p>
+
+  <p>
+    Depending on the purchase operation and available SDK features,
+    Unity IAP and Google may process:
+  </p>
+
+  <ul>
+    <li>
+      Purchase history and transaction information, such as product IDs,
+      prices, currency, purchase status, transaction identifiers,
+      receipts, and purchase tokens.
+    </li>
+    <li>
+      User, installation, device, or session identifiers where available.
+    </li>
+    <li>
+      Device and technical information, such as device model, operating
+      system, app version, language, and locale.
+    </li>
+    <li>
+      Approximate location, such as country inferred from an IP address.
+      This does not require access to your precise GPS location.
+    </li>
+    <li>
+      Crash or error logs, diagnostic information, and other performance
+      information associated with operation of the purchase services.
+    </li>
+  </ul>
+
+  <p>
+    This information supports purchase functionality, transaction delivery
+    and deduplication, operational analytics and reporting, troubleshooting,
+    security, and fraud prevention. This processing is separate from the
+    local-only saved boards and gameplay records described in Section 1.
+    Purchase service network requests use encrypted HTTPS connections.
+  </p>
+
+  <p>
+    For further information, see
+    <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">
+      Unity's Game Player and App User Privacy Policy
+    </a>,
+    <a href="https://docs.unity.com/en-us/iap/privacy-and-consent/google-play-data-safety">
+      Unity IAP's Google Play data safety information
+    </a>, and
+    <a href="https://policies.google.com/privacy">
+      Google's Privacy Policy
+    </a>.
+  </p>
+
+  <p>
+    The game does not request access to contacts, precise location,
+    the camera, microphone, or personal photo library.
+    You do not need to provide a name, email address, or login to play.
+  </p>
+
+  <p>
+    Google Play and Android may independently process installation,
+    update, platform diagnostic, payment, and backup information under
+    your platform settings and Google's policies.
   </p>
 
   <h2 id="support">3. Information you provide to support</h2>
@@ -235,96 +276,139 @@
   <p>
     If you email us, we receive your email address and whatever information
     you choose to include, such as your message, app version, device details,
-    screenshots, or local logs. We use it to respond, investigate problems,
-    handle privacy requests, and maintain necessary support records.
-    Screenshots and logs are not automatically attached or uploaded by
-    the game.
+    screenshots, order ID, or local logs. We use this information to respond,
+    investigate problems, handle privacy requests, and maintain necessary
+    support records. Screenshots and local logs are not automatically
+    attached or uploaded by the game.
   </p>
 
   <p>
-    Please do not send passwords, full payment-card details, or unnecessary
-    sensitive information. Our email providers process messages to deliver
-    support. Where a legal basis is required, we process this information
-    to provide requested assistance, pursue legitimate interests in
-    maintaining and securing our services where permitted, or meet
-    legal obligations.
+    Please do not send passwords, full payment-card details, raw purchase
+    tokens, or unnecessary sensitive information. Our email providers
+    process messages to deliver support.
   </p>
 
-  <h2 id="sharing">4. Sharing and international processing</h2>
+  <p>
+    Where a legal basis is required, we process information to provide
+    requested assistance or purchase functionality, pursue legitimate
+    interests in maintaining and securing our services where permitted,
+    or meet legal obligations. Where applicable law requires consent,
+    the relevant processing must be based on that consent.
+  </p>
+
+  <h2 id="sharing">4. Providers and international processing</h2>
 
   <p>
-    We do not sell personal information or share it for targeted advertising.
+    We do not sell personal information or use it for targeted advertising.
     Local game data is not automatically transmitted to us, so we do not
     share a server-side copy of your save or gameplay history.
   </p>
 
   <p>
-    Email and website-hosting providers process information needed to deliver
-    those services. We may disclose support information where required by law
-    or reasonably necessary to protect rights, prevent misuse, or secure our
-    services. Providers may process information outside your country under
-    their applicable terms, policies, and safeguards.
+    Google and Unity process purchase-related and operational information
+    through the services described above. Email and website-hosting
+    providers process information needed to deliver those services.
+    Depending on the activity, a provider may process information on our
+    behalf or independently under its own terms and privacy policy.
+  </p>
+
+  <p>
+    We may disclose support information where required by law or reasonably
+    necessary to protect rights, prevent misuse, or secure our services.
+    Providers may process information outside your country under their
+    applicable terms, policies, and safeguards.
   </p>
 
   <h2 id="retention">5. Retention and security</h2>
 
   <p>
-    Local game data remains on your device until cleared, overwritten, or
-    removed. Local gameplay logs are rotated to limit their size.
-    Backups, if enabled, follow platform retention settings.
+    Local game data remains on your device until cleared, overwritten,
+    or removed. Local gameplay logs are rotated to limit their size.
+    Purchase delivery identifiers remain with the local wallet to prevent
+    duplicate fulfillment. Backups, if enabled, follow platform retention
+    settings.
+  </p>
+
+  <p>
+    Google and Unity retain provider-held transaction and operational
+    information according to their policies and applicable obligations.
+    Clearing local app data does not delete records held independently
+    by those providers.
   </p>
 
   <p>
     We retain support correspondence only as long as needed to resolve
-    requests, maintain necessary service records, and meet legal obligations.
-    You may ask us to delete information you sent, subject to those
+    requests, maintain necessary service records, and meet legal
     obligations. Email and hosting providers retain their operational
     records under their own policies.
   </p>
 
   <p>
     Game saves use the operating system's app storage.
-    We do not claim that saves are separately encrypted by the game or that
-    any storage or transmission method is completely secure.
+    We do not claim that saves are separately encrypted by the game or
+    that any storage or transmission method is completely secure.
     Access to support correspondence is limited to people and providers
     who need it for support and related obligations.
   </p>
 
-  <h2 id="your-choices">6. Your choices and privacy requests</h2>
+  <h2 id="your-choices">6. Your choices and data deletion requests</h2>
 
   <ul>
     <li>
-      Play without creating an account or providing contact information.
+      Play without creating a Yuzubara account or providing contact
+      information.
     </li>
     <li>
       Delete local data through Android Settings &rarr; Apps &rarr;
-      Yuzubara: Capybara Puzzle &rarr; Storage &rarr; Clear storage;
-      wording varies by device. This removes progress, oranges, and item
-      inventory, so consider that loss before proceeding.
+      Yuzubara: Capybara Puzzle &rarr; Storage &rarr; Clear storage.
+      Wording varies by device. This removes progress, oranges,
+      and item inventory, so consider that loss before proceeding.
     </li>
     <li>
       Manage platform backups through Android or Google account settings.
       Clearing local data does not necessarily remove an existing backup.
     </li>
     <li>
-      Choose whether to contact support and what information to include.
+      Cancel an optional purchase before confirming it in Google Play.
+      Google Play handles refund requests under its rules.
     </li>
     <li>
-      Request access, correction, deletion, restriction, objection, or
-      portability of personal information we hold, where applicable, at
-      <a href="mailto:support@yukimind.com?subject=Yuzubara%20privacy%20request">
-        support@yukimind.com
-      </a>.
-      Identify the game and describe your request. We may ask for limited
-      information to verify it.
+      Choose whether to contact support and what information to include.
     </li>
   </ul>
 
   <p>
+    To request access, correction, deletion, restriction, objection,
+    or portability of personal information we hold or process through
+    our service providers, where applicable, email
+    <a href="mailto:support@yukimind.com?subject=Yuzubara%20data%20deletion%20request">
+      support@yukimind.com
+    </a>.
+    For a deletion request, you may use the subject
+    <strong>Yuzubara data deletion request</strong>.
+  </p>
+
+  <p>
+    Identify Yuzubara and describe the data or request concerned.
+    If relevant, include the order ID and approximate purchase date.
+    Do not include passwords, full payment-card details, or raw purchase
+    tokens. We may ask for limited information to verify the request.
+  </p>
+
+  <p>
+    We review requests manually. Where Unity processes data on our behalf,
+    we can submit an appropriate request through Unity support.
+    Where Google or Unity acts independently, we will direct you to the
+    relevant provider's request process.
+    Some records may be retained for legal compliance, accounting,
+    dispute resolution, security, or fraud prevention.
+  </p>
+
+  <p>
     There is no Yuzubara player account to delete.
     We cannot remotely access or erase a local-only save.
-    Independently held platform or hosting information may require the
-    provider's own controls or request channels.
+    Independently held platform or hosting information may require
+    the provider's own controls or request channels.
     Depending on your location, you may contact your local
     data-protection authority.
   </p>
@@ -332,11 +416,17 @@
   <h2 id="children">7. Children's privacy</h2>
 
   <p>
-    The local-only approach to gameplay data applies regardless of age.
-    We do not knowingly collect personal information from children through
-    the game, require children to register, or include advertising or tracking
-    SDKs in this version. If you believe a child has sent personal information
-    directly to us, contact
+    The local-only approach to saved gameplay data applies regardless of age.
+    We do not require children to register, request their contact details
+    to play, or include advertising in this version.
+    The purchase-related SDK processing described in this policy also
+    applies when purchase services are used.
+    Purchases should be supervised by a parent or guardian where required.
+  </p>
+
+  <p>
+    If you believe a child has sent personal information directly to us,
+    contact
     <a href="mailto:support@yukimind.com">support@yukimind.com</a>
     so we can review and address it, including deletion where appropriate.
   </p>
@@ -344,9 +434,10 @@
   <h2 id="website">8. This policy website</h2>
 
   <p>
-    This page uses GitHub Pages. It includes no advertising, analytics scripts,
-    external fonts, or tracking cookies. GitHub may process IP addresses and
-    request logs to deliver and secure the site. See the
+    This page uses GitHub Pages. It includes no advertising, analytics
+    scripts, external fonts, or tracking cookies.
+    GitHub may process IP addresses and request logs to deliver and secure
+    the site. See the
     <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">
       GitHub General Privacy Statement
     </a>.
@@ -356,11 +447,12 @@
   <h2 id="changes">9. Policy changes</h2>
 
   <p>
-    We may update this policy when the game, providers, or relevant requirements
-    change. We will revise the date above and provide additional notice or
-    obtain consent where required. New advertising, analytics, cloud-save,
-    or payment services require corresponding disclosures; they are not
-    active services in this policy.
+    We may update this policy when the game, providers, or relevant
+    requirements change. We will revise the date above and provide
+    additional notice or obtain consent where required.
+    We will update the disclosures before adding advertising, gameplay
+    analytics, developer-hosted cloud saves, or materially changing
+    payment services.
   </p>
 
   <h2 id="contact">10. Contact</h2>
